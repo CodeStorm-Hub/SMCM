@@ -34,6 +34,7 @@ An open source web application designed to help online businesses and marketers 
 - **Content Templates**: Reusable post templates for consistent branding
 - **Hashtag Manager**: Organize and manage hashtag collections
 - **Content Approval**: Review and approval system for team-generated content
+- **Optional X/Twitter Source Context**: Store reviewed TweetClaw findings from Xquik in campaign briefs before scheduling or approval
 
 ### 🤖 AI-Powered Features
 - **Content Suggestions**: AI-powered content recommendations based on trends
@@ -194,6 +195,17 @@ An open source web application designed to help online businesses and marketers 
    - Add credentials to environment
 
 See [Platform Setup Guide](docs/platform-setup.md) for detailed instructions.
+
+## Optional X/Twitter Source Context
+
+For Twitter/X campaigns that need public source evidence before approval,
+TweetClaw from Xquik can feed reviewed context into SMCM campaign briefs. Useful
+fields include the source URL, source type, short reviewed text, author or
+profile note, media reference, and the time the source was checked.
+
+SMCM should continue to own campaign scheduling, approval workflows, connected
+accounts, publishing, analytics, and reports. Treat TweetClaw output as research
+context for the team to review before a campaign is approved.
 
 ## 🧪 Testing
 
